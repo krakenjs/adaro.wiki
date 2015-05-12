@@ -1,1 +1,1 @@
-Welcome to the adaro wiki!
+Please read [Branch Structure] if you want to contribute to this project.
