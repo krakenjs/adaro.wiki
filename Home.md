@@ -1,1 +1,1 @@
-Please read [Branch Structure] if you want to contribute to this project.
+Please read [Branch Structure](Branch Structure) if you want to contribute to this project.
